@@ -1,0 +1,307 @@
+[
+  {
+    "id": "mailwing",
+    "name": "MailWing",
+    "nameEn": "MailWing",
+    "platform": "Windows + Android",
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "version": "v2.2.22",
+    "tagsRu": [
+      "Windows",
+      "Android",
+      "Почта / IMAP",
+      "Локальный ИИ",
+      "RU / EN"
+    ],
+    "tagsEn": [
+      "Windows",
+      "Android",
+      "Email / IMAP",
+      "Local AI",
+      "RU / EN"
+    ],
+    "description": "Кроссплатформенный почтовый клиент (Windows + Android, Frosted Glass, 100% бесплатно и без ограничений): Единый ящик на любое число аккаунтов, IMAP/SMTP + OAuth2 (XOAUTH2), серверные ярлыки почты, полная выгрузка всех папок и ярлыков с сервера, Мастер безопасной чистки, восстановление из Корзины, встроенный 100% оффлайн-ИИ (llama.cpp), прокси картинок и защита приватности в WebView, быстрые клавиши и .mwbackup.",
+    "descriptionEn": "Cross-platform email client (Windows + Android, Frosted Glass, 100% free & unlimited): Unified Inbox for unlimited accounts, IMAP/SMTP + OAuth2 (XOAUTH2), server IMAP labels, full-mailbox download across all folders & labels, Safe Cleanup wizard, Trash restore, 100% offline on-device AI (llama.cpp), in-process image proxy & WebView Privacy Shield, desktop hotkeys, and encrypted .mwbackup sync.",
+    "downloadLabelRu": "Скачать (.zip / .apk)",
+    "downloadLabelEn": "Download (.zip / .apk)",
+    "screenshotRu": "https://raw.githubusercontent.com/88888x88888x88888-ops/mailwing/main/assets/screenshot-main-ru.png",
+    "screenshotEn": "https://raw.githubusercontent.com/88888x88888x88888-ops/mailwing/main/assets/screenshot-main-en.png",
+    "screenshots": [
+      {
+        "platform": "Windows",
+        "kind": "desktop",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/mailwing/main/assets/screenshot-main-ru.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/mailwing/main/assets/screenshot-main-en.png"
+      },
+      {
+        "platform": "Android",
+        "kind": "mobile",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/mailwing/main/assets/screenshot-android-ru.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/mailwing/main/assets/screenshot-android-en.png"
+      }
+    ],
+    "repoUrl": "https://github.com/88888x88888x88888-ops/mailwing",
+    "releaseUrl": "https://github.com/88888x88888x88888-ops/mailwing/releases/latest",
+    "releasedAt": "2026-12-12"
+  },
+  {
+    "id": "chto-pozhrat",
+    "name": "ЧЁ пожрать?",
+    "nameEn": "What's to Eat? (ЧЁ пожрать?)",
+    "platform": "Windows + Android",
+    "platforms": [
+      "Windows",
+      "Android"
+    ],
+    "version": "v1.5.1",
+    "tagsRu": [
+      "Windows",
+      "Android",
+      "Облако / Wi-Fi",
+      "RU / EN"
+    ],
+    "tagsEn": [
+      "Windows",
+      "Android",
+      "Cloud / Wi-Fi",
+      "RU / EN"
+    ],
+    "description": "Семейная оболочка для вашей книги рецептов (Windows + Android): голосовалка «Хочу 👍» со сбросом каждую неделю, «❤️ Любимое блюдо», план меню на несколько недель и 3-дневный «Праздничный стол», КБЖУ, список покупок «Чё купила?», синхронизация рецептов и фото через облако/Wi-Fi и обмен книгами в Threads.",
+    "descriptionEn": "Cross-platform family cookbook shell (Windows + Android): weekly auto-resetting \"Want 👍\" voting, permanent \"❤️ Favorite dish\", multi-week & 3-day Holiday Feast planner, KBJU tracker, aisle-grouped shopping list, Cloud/Wi-Fi recipe & photo sync, and cookbook sharing.",
+    "downloadLabelRu": "Скачать (.zip / .apk)",
+    "downloadLabelEn": "Download (.zip / .apk)",
+    "screenshotRu": "https://raw.githubusercontent.com/88888x88888x88888-ops/chto-pozhrat/main/assets/screenshot-main-ru.png",
+    "screenshotEn": "https://raw.githubusercontent.com/88888x88888x88888-ops/chto-pozhrat/main/assets/screenshot-main-en.png",
+    "screenshots": [
+      {
+        "platform": "Windows",
+        "kind": "desktop",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/chto-pozhrat/main/assets/screenshot-main-ru.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/chto-pozhrat/main/assets/screenshot-main-en.png"
+      },
+      {
+        "platform": "Android",
+        "kind": "mobile",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/chto-pozhrat/main/assets/screenshot-android-ru.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/chto-pozhrat/main/assets/screenshot-android-en.png"
+      }
+    ],
+    "repoUrl": "https://github.com/88888x88888x88888-ops/chto-pozhrat",
+    "releaseUrl": "https://github.com/88888x88888x88888-ops/chto-pozhrat/releases/latest",
+    "releasedAt": "2026-12-12"
+  },
+  {
+    "id": "dlna-plus-mini-server",
+    "name": "DLNA+ mini-server",
+    "nameEn": "DLNA+ mini-server",
+    "platform": "Windows",
+    "platforms": [
+      "Windows"
+    ],
+    "version": "v1.1.4",
+    "tagsRu": [
+      "Windows",
+      "NAS / Docker",
+      "Rust",
+      "RU / EN"
+    ],
+    "tagsEn": [
+      "Windows",
+      "NAS / Docker",
+      "Rust",
+      "RU / EN"
+    ],
+    "description": "Нативный DLNA/UPnP медиасервер в полупрозрачном стиле Frosted Glass (Windows) + DLNA+ NAS mini-server (Synology/Docker): переименование и PIN-защита папок, побайтовая перемотка 4K/MKV, единая веб-панель и транскодирование FFmpeg.",
+    "descriptionEn": "Native Windows DLNA/UPnP media server with Frosted Translucent Glass UI + DLNA+ NAS mini-server (Synology/Docker): folder rename & PIN locks, 4K/MKV Range seeking, unified Web UI, and optional FFmpeg transcoding.",
+    "downloadLabelRu": "Скачать (.zip)",
+    "downloadLabelEn": "Download (.zip)",
+    "screenshotRu": "https://raw.githubusercontent.com/88888x88888x88888-ops/dlna-plus-mini-server/main/assets/screenshot-main-ru.png",
+    "screenshotEn": "https://raw.githubusercontent.com/88888x88888x88888-ops/dlna-plus-mini-server/main/assets/screenshot-main-en.png",
+    "screenshots": [
+      {
+        "platform": "Windows",
+        "kind": "desktop",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/dlna-plus-mini-server/main/assets/screenshot-main-ru.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/dlna-plus-mini-server/main/assets/screenshot-main-en.png"
+      }
+    ],
+    "repoUrl": "https://github.com/88888x88888x88888-ops/dlna-plus-mini-server",
+    "releaseUrl": "https://github.com/88888x88888x88888-ops/dlna-plus-mini-server/releases/latest",
+    "releasedAt": "2026-12-12"
+  },
+  {
+    "id": "pinshot",
+    "name": "PinShot",
+    "nameEn": "PinShot",
+    "platform": "Windows",
+    "platforms": [
+      "Windows"
+    ],
+    "version": "v1.2.1",
+    "tagsRu": [
+      "Windows",
+      "Rust",
+      "Win+Shift+S",
+      "Приватность",
+      "RU / EN"
+    ],
+    "tagsEn": [
+      "Windows",
+      "Rust",
+      "Win+Shift+S",
+      "Privacy",
+      "RU / EN"
+    ],
+    "description": "Нативная утилита в трее для снимков Win+Shift+S: настраиваемые шаблоны имён ({site}_{date} и конструктор заготовок), папки по приложениям и сайтам, защита приватных окон (банки, Госуслуги, пароли, Инкогнито), мгновенный захват окна до «Ножниц» и редактор с размытием, закраской и перезаписью оригинала.",
+    "descriptionEn": "Native Windows tray utility for Win+Shift+S captures: customizable filename templates ({site}_{date} + token builder), per-app & per-site folders, private window exclusions (banks, gov portals, password managers, Incognito), zero-latency window tracking, and an editor with blur, solid redact, and original overwrite.",
+    "downloadLabelRu": "Скачать (.zip)",
+    "downloadLabelEn": "Download (.zip)",
+    "screenshotRu": "https://raw.githubusercontent.com/88888x88888x88888-ops/pinshot/main/assets/screenshot-settings-ru.png",
+    "screenshotEn": "https://raw.githubusercontent.com/88888x88888x88888-ops/pinshot/main/assets/screenshot-settings-en.png",
+    "screenshots": [
+      {
+        "platform": "Windows",
+        "kind": "desktop",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/pinshot/main/assets/screenshot-settings-ru.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/pinshot/main/assets/screenshot-settings-en.png"
+      },
+      {
+        "platform": "Windows · Privacy",
+        "kind": "desktop",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/pinshot/main/assets/screenshot-privacy-ru.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/pinshot/main/assets/screenshot-privacy-en.png"
+      }
+    ],
+    "repoUrl": "https://github.com/88888x88888x88888-ops/pinshot",
+    "releaseUrl": "https://github.com/88888x88888x88888-ops/pinshot/releases/latest",
+    "releasedAt": "2026-12-12"
+  },
+  {
+    "id": "multi-monitor-tray-dimmer",
+    "name": "Multi-Monitor Tray Dimmer",
+    "nameEn": "Multi-Monitor Tray Dimmer",
+    "platform": "Windows",
+    "platforms": [
+      "Windows"
+    ],
+    "version": "v1.2.6",
+    "tagsRu": [
+      "Windows",
+      "Rust",
+      "Frosted Glass",
+      "DDC/CI"
+    ],
+    "tagsEn": [
+      "Windows",
+      "Rust",
+      "Frosted Glass",
+      "DDC/CI"
+    ],
+    "description": "Лёгкая нативная утилита в трее (Frosted Glass) для раздельной регулировки яркости и затемнения каждого монитора по DDC/CI + программный оверлей и глобальные хоткеи.",
+    "descriptionEn": "Lightweight native Windows tray utility (Frosted Glass) for per-monitor and synced brightness dimming via DDC/CI, software overlay, and global hotkeys.",
+    "downloadLabelRu": "Скачать (.zip)",
+    "downloadLabelEn": "Download (.zip)",
+    "screenshotRu": "https://raw.githubusercontent.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/main/assets/screenshot-flyout.png",
+    "screenshotEn": "https://raw.githubusercontent.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/main/assets/screenshot-flyout-en.png",
+    "screenshots": [
+      {
+        "platform": "Windows",
+        "kind": "desktop",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/main/assets/screenshot-flyout.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/main/assets/screenshot-flyout-en.png"
+      },
+      {
+        "platform": "Windows · About",
+        "kind": "desktop",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/main/assets/screenshot-about.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/main/assets/screenshot-about-en.png"
+      }
+    ],
+    "repoUrl": "https://github.com/88888x88888x88888-ops/multi-monitor-tray-dimmer",
+    "releaseUrl": "https://github.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/releases/latest",
+    "releasedAt": "2026-12-12"
+  },
+  {
+    "id": "dnevnik-ii",
+    "name": "Дневник ИИ / AI Diary",
+    "nameEn": "AI Diary / Дневник ИИ",
+    "platform": "Android",
+    "platforms": [
+      "Android"
+    ],
+    "version": "v1.1.2",
+    "tagsRu": [
+      "Android",
+      "100% Офлайн",
+      "Локальный ИИ",
+      "RU / EN"
+    ],
+    "tagsEn": [
+      "Android",
+      "100% Offline",
+      "On-device AI",
+      "RU / EN"
+    ],
+    "description": "100% офлайн личный дневник со встроенной локальной нейросетью (llama.cpp / fllama), голосовым вводом, скрытием личного текста и фото, быстрым поиском, режимом «Архивариус» и ZIP-бэкапами.",
+    "descriptionEn": "100% offline personal diary powered by on-device local LLMs (llama.cpp / fllama), with voice dictation, hidden text & blurred photos, instant local search, Archivist Q&A, and local ZIP backups.",
+    "downloadLabelRu": "Скачать (.apk)",
+    "downloadLabelEn": "Download (.apk)",
+    "screenshotRu": "https://raw.githubusercontent.com/88888x88888x88888-ops/dnevnik-ii/main/assets/screenshots/preview_dark_light.png",
+    "screenshotEn": "https://raw.githubusercontent.com/88888x88888x88888-ops/dnevnik-ii/main/assets/screenshots/preview_dark_light.png",
+    "screenshots": [
+      {
+        "platform": "Android",
+        "kind": "mobile",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/dnevnik-ii/main/assets/screenshots/preview_dark_light.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/dnevnik-ii/main/assets/screenshots/preview_dark_light.png"
+      }
+    ],
+    "repoUrl": "https://github.com/88888x88888x88888-ops/dnevnik-ii",
+    "releaseUrl": "https://github.com/88888x88888x88888-ops/dnevnik-ii/releases/latest",
+    "releasedAt": "2026-12-12"
+  },
+  {
+    "id": "pulse-hud",
+    "name": "PulseHUD",
+    "nameEn": "PulseHUD",
+    "platform": "Windows",
+    "platforms": [
+      "Windows"
+    ],
+    "version": "v1.2.9",
+    "tagsRu": [
+      "Windows",
+      "Rust",
+      "HUD",
+      "Вот бы!",
+      "RU / EN"
+    ],
+    "tagsEn": [
+      "Windows",
+      "Rust",
+      "HUD",
+      "Votby",
+      "RU / EN"
+    ],
+    "description": "Мультимониторный Frosted Glass дашборд со свободной модульной сеткой (drag & resize) для статистики релизов и трафика GitHub, аналитики Threads, очереди публикаций Threads Autoposter и идей на «Вот бы!» (votby.ru).",
+    "descriptionEn": "Multi-monitor Frosted Glass dashboard with customizable modular grid (drag & resize) for GitHub Releases & traffic stats, Threads analytics, Threads Autoposter queue & publishing status, and Votby.ru idea telemetry & polls.",
+    "downloadLabelRu": "Скачать (.zip)",
+    "downloadLabelEn": "Download (.zip)",
+    "screenshotRu": "https://raw.githubusercontent.com/88888x88888x88888-ops/pulse-hud/main/assets/screenshot-main-ru.png",
+    "screenshotEn": "https://raw.githubusercontent.com/88888x88888x88888-ops/pulse-hud/main/assets/screenshot-main-en.png",
+    "screenshots": [
+      {
+        "platform": "Windows",
+        "kind": "desktop",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/pulse-hud/main/assets/screenshot-main-ru.png",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/pulse-hud/main/assets/screenshot-main-en.png"
+      }
+    ],
+    "repoUrl": "https://github.com/88888x88888x88888-ops/pulse-hud",
+    "releaseUrl": "https://github.com/88888x88888x88888-ops/pulse-hud/releases/latest",
+    "releasedAt": "2026-12-12"
+  }
+]
