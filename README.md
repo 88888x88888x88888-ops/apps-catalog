@@ -85,6 +85,16 @@
 
 ---
 
+### Icon Forge
+`Android` · `Иконки` · `Threads` · `Виджеты 1×1` · `RU / EN`
+
+Android-студия иконок: импорт из Threads (WebView) и галереи, двухпроходная автонарезка со скриншотов, чистые виджеты 1×1 без значка в углу, маски (Squircle/Круг/Квадрат), авто-кроп, наборы `.icpack` с опциональными обоями, панорамирование/зум обоев и дизайн Accordee.
+
+- **[Скачать (.apk / .zip)](https://github.com/88888x88888x88888-ops/icon-forge/releases/latest)**
+- **[Репозиторий и скриншоты](https://github.com/88888x88888x88888-ops/icon-forge)**
+
+---
+
 ## Обратная связь и каталог
 
 Все утилиты в этом каталоге полностью бесплатны и с открытым исходным кодом (без скрытых ограничений):
@@ -170,6 +180,16 @@ Multi-monitor Frosted Glass dashboard for GitHub Releases & traffic stats, Threa
 
 - **[Download (.zip)](https://github.com/88888x88888x88888-ops/pulse-hud/releases/latest)**
 - **[Repository & screenshots](https://github.com/88888x88888x88888-ops/pulse-hud)**
+
+---
+
+### Icon Forge
+`Android` · `Icons` · `Threads` · `1×1 Widgets` · `RU / EN`
+
+Android icon studio: Threads (WebView) and gallery import, two-pass screenshot icon slicer, badge-free 1×1 home-screen widgets, masks (Squircle/Circle/Square), auto-crop, shareable `.icpack` bundles with opt-in wallpaper, pinch/pan wallpaper preview, and Accordee theme.
+
+- **[Download (.apk / .zip)](https://github.com/88888x88888x88888-ops/icon-forge/releases/latest)**
+- **[Repository & screenshots](https://github.com/88888x88888x88888-ops/icon-forge)**
 
 ---
 
