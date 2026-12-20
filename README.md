@@ -88,7 +88,7 @@
 ### Icon Forge
 `Android` · `Иконки` · `Threads` · `Виджеты 1×1` · `RU / EN`
 
-Android-студия иконок: импорт из Threads (WebView) и галереи, двухпроходная автонарезка со скриншотов, чистые виджеты 1×1 без значка в углу, маски (Squircle/Круг/Квадрат), авто-кроп, наборы `.icpack` с опциональными обоями, панорамирование/зум обоев и дизайн Accordee.
+Android-студия иконок: скачайте иконки или скриншот из Threads/мессенджеров и импортируйте в приложение (галерея или двухпроходная автонарезка со скрина), чистые виджеты 1×1 без значка в углу, маски (Squircle/Круг/Квадрат), авто-кроп, наборы `.icpack` с опциональными обоями, панорамирование/зум обоев и дизайн Accordee.
 
 - **[Скачать (.apk / .zip)](https://github.com/88888x88888x88888-ops/icon-forge/releases/latest)**
 - **[Репозиторий и скриншоты](https://github.com/88888x88888x88888-ops/icon-forge)**
@@ -186,7 +186,7 @@ Multi-monitor Frosted Glass dashboard for GitHub Releases & traffic stats, Threa
 ### Icon Forge
 `Android` · `Icons` · `Threads` · `1×1 Widgets` · `RU / EN`
 
-Android icon studio: Threads (WebView) and gallery import, two-pass screenshot icon slicer, badge-free 1×1 home-screen widgets, masks (Squircle/Circle/Square), auto-crop, shareable `.icpack` bundles with opt-in wallpaper, pinch/pan wallpaper preview, and Accordee theme.
+Android icon studio: save icons or screenshots from Threads/messengers and import them into the app (gallery or two-pass screenshot slicer), badge-free 1×1 home-screen widgets, masks (Squircle/Circle/Square), auto-crop, shareable `.icpack` bundles with opt-in wallpaper, pinch/pan wallpaper preview, and Accordee theme.
 
 - **[Download (.apk / .zip)](https://github.com/88888x88888x88888-ops/icon-forge/releases/latest)**
 - **[Repository & screenshots](https://github.com/88888x88888x88888-ops/icon-forge)**

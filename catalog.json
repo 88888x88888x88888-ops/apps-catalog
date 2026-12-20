@@ -327,8 +327,8 @@
       "1×1 Widgets",
       "RU / EN"
     ],
-    "description": "Android-студия иконок: импорт из Threads (WebView) и галереи, двухпроходная автонарезка со скриншотов, чистые виджеты 1×1 без значка в углу, маски (Squircle/Круг/Квадрат), авто-кроп, наборы .icpack с опциональными обоями, панорамирование/зум обоев и дизайн Accordee.",
-    "descriptionEn": "Android icon studio: Threads (WebView) and gallery import, two-pass screenshot icon slicer, badge-free 1×1 home-screen widgets, masks (Squircle/Circle/Square), auto-crop, shareable .icpack bundles with opt-in wallpaper, pinch/pan wallpaper preview, and Accordee theme.",
+    "description": "Android-студия иконок: скачайте иконки или скриншот из Threads/мессенджеров и импортируйте в приложение (галерея или двухпроходная автонарезка со скрина), чистые виджеты 1×1 без значка в углу, маски (Squircle/Круг/Квадрат), авто-кроп, наборы .icpack с опциональными обоями, панорамирование/зум обоев и дизайн Accordee.",
+    "descriptionEn": "Android icon studio: save icons or screenshots from Threads/messengers and import them into the app (gallery or two-pass screenshot slicer), badge-free 1×1 home-screen widgets, masks (Squircle/Circle/Square), auto-crop, shareable .icpack bundles with opt-in wallpaper, pinch/pan wallpaper preview, and Accordee theme.",
     "downloadLabelRu": "Скачать (.apk / .zip)",
     "downloadLabelEn": "Download (.apk / .zip)",
     "screenshotRu": "https://raw.githubusercontent.com/88888x88888x88888-ops/icon-forge/main/assets/screenshots/screen_01_icons_ru.jpg",
