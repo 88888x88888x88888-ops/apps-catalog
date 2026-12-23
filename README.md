@@ -95,6 +95,16 @@ Android-студия иконок: скачайте иконки или скри
 
 ---
 
+### ForgeDesk
+`Android` · `Лаунчер` · `Виджеты` · `Иконки` · `RU / EN`
+
+Нативный Android-лаунчер на базе открытого кода Lawnchair (Apache 2.0) с локальными папками-пакетами иконок (`/sdcard/IconPacks/`, 8 оптимизированных WebP-наборов в комплекте), автоподстановкой иконок по имени приложения, управлением паками по мини-папкам, адаптивным доком и подсказками для Android 13–15.
+
+- **[Скачать (.apk / .zip)](https://github.com/88888x88888x88888-ops/ForgeDesk/releases/latest)**
+- **[Репозиторий и скриншоты](https://github.com/88888x88888x88888-ops/ForgeDesk)**
+
+---
+
 ## Обратная связь и каталог
 
 Все утилиты в этом каталоге полностью бесплатны и с открытым исходным кодом (без скрытых ограничений):
@@ -190,6 +200,16 @@ Android icon studio: save icons or screenshots from Threads/messengers and impor
 
 - **[Download (.apk / .zip)](https://github.com/88888x88888x88888-ops/icon-forge/releases/latest)**
 - **[Repository & screenshots](https://github.com/88888x88888x88888-ops/icon-forge)**
+
+---
+
+### ForgeDesk
+`Android` · `Launcher` · `Widgets` · `Icons` · `RU / EN`
+
+Android launcher built on open-source Lawnchair (Apache 2.0) with local folder-based icon packs (`/sdcard/IconPacks/`, 8 optimized WebP packs bundled), name-based auto-matching, mini-folder pack management, adaptive dock, and one-tap Android 13–15 system tips.
+
+- **[Download (.apk / .zip)](https://github.com/88888x88888x88888-ops/ForgeDesk/releases/latest)**
+- **[Repository & screenshots](https://github.com/88888x88888x88888-ops/ForgeDesk)**
 
 ---
 

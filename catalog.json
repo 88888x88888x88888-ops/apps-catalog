@@ -350,5 +350,58 @@
     "repoUrl": "https://github.com/88888x88888x88888-ops/icon-forge",
     "releaseUrl": "https://github.com/88888x88888x88888-ops/icon-forge/releases/latest",
     "releasedAt": "2026-12-20"
+  },
+  {
+    "id": "forgedesk",
+    "name": "ForgeDesk",
+    "nameEn": "ForgeDesk",
+    "platform": "Android",
+    "platforms": [
+      "Android"
+    ],
+    "version": "v1.3.7",
+    "tagsRu": [
+      "Android",
+      "Лаунчер",
+      "Виджеты",
+      "Иконки",
+      "RU / EN"
+    ],
+    "tagsEn": [
+      "Android",
+      "Launcher",
+      "Widgets",
+      "Icons",
+      "RU / EN"
+    ],
+    "description": "Android-лаунчер на базе открытого кода Lawnchair (Apache 2.0) с локальными папками-пакетами иконок (/sdcard/IconPacks/, 8 оптимизированных WebP-наборов в комплекте), автоподстановкой иконок по имени приложения, управлением паками по мини-папкам, адаптивным доком (плавно опускается при скрытии строки поиска) и подсказками для Android 13–15.",
+    "descriptionEn": "Android launcher built on open-source Lawnchair (Apache 2.0) with local folder-based icon packs (/sdcard/IconPacks/, 8 optimized WebP packs bundled), name-based auto-matching, mini-folder pack management, adaptive dock (drops smoothly when search bar is hidden), and one-tap Android 13–15 system tips.",
+    "downloadLabelRu": "Скачать (.apk / .zip)",
+    "downloadLabelEn": "Download (.apk / .zip)",
+    "screenshotRu": "https://raw.githubusercontent.com/88888x88888x88888-ops/ForgeDesk/main/assets/screenshots/screen_01_home.jpg",
+    "screenshotEn": "https://raw.githubusercontent.com/88888x88888x88888-ops/ForgeDesk/main/assets/screenshots/screen_01_home.jpg",
+    "screenshots": [
+      {
+        "platform": "Android",
+        "kind": "mobile",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/ForgeDesk/main/assets/screenshots/screen_01_home.jpg",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/ForgeDesk/main/assets/screenshots/screen_01_home.jpg"
+      },
+      {
+        "platform": "Android",
+        "kind": "mobile",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/ForgeDesk/main/assets/screenshots/screen_02_settings.jpg",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/ForgeDesk/main/assets/screenshots/screen_02_settings.jpg"
+      },
+      {
+        "platform": "Android",
+        "kind": "mobile",
+        "ru": "https://raw.githubusercontent.com/88888x88888x88888-ops/ForgeDesk/main/assets/screenshots/screen_03_widgets.jpg",
+        "en": "https://raw.githubusercontent.com/88888x88888x88888-ops/ForgeDesk/main/assets/screenshots/screen_03_widgets.jpg"
+      }
+    ],
+    "repoUrl": "https://github.com/88888x88888x88888-ops/ForgeDesk",
+    "releaseUrl": "https://github.com/88888x88888x88888-ops/ForgeDesk/releases/latest",
+    "releasedAt": "2026-12-23"
   }
 ]
