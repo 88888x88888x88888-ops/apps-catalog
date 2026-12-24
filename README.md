@@ -15,6 +15,16 @@
 
 ## Выпущенные релизы
 
+### KeyFlip
+`Windows` · `Rust` · `Раскладка RU/EN` · `0% сети` · `RU / EN`
+
+100% офлайн-переключатель раскладки, движок автозамены сниппетов и индикатор языков в виде флагов (`RU ↔ EN`) в трее для Windows 11 (Rust + Win32, без сетевых библиотек): перевод последнего слова по `Pause` / `2× Left Shift` без порчи буфера обмена, транслит выделенного (`Shift + Tab`), кликабельный список замен по клику на флажок в трее, встроенный редактор сниппетов, импорт из Punto Switcher (`replace.dat`) и автовосстановление хуков после сна/гибернации.
+
+- **[Скачать (.zip)](https://github.com/88888x88888x88888-ops/keyflip/releases/latest)**
+- **[Репозиторий и скриншоты](https://github.com/88888x88888x88888-ops/keyflip)**
+
+---
+
 ### MailWing
 `Windows` · `Android` · `Почта / IMAP` · `Локальный ИИ` · `RU / EN`
 
@@ -122,6 +132,16 @@ Each project has its own public repository with full source code, documentation,
 > **Mobile & desktop storefront:** [88888x88888x88888-ops.github.io/apps-catalog](https://88888x88888x88888-ops.github.io/apps-catalog/) — responsive showcase with screenshots, platform filters, and direct download buttons.
 
 ## Releases
+
+### KeyFlip
+`Windows` · `Rust` · `Layout RU/EN` · `Zero-Network` · `RU / EN`
+
+100% offline, zero-network keyboard layout switcher, snippet auto-replacement engine, and `RU ↔ EN` tray language flags for Windows 11 (pure Rust + Win32): last-word conversion (`Pause` or `2× Left Shift`) without touching the clipboard, selection transliteration (`Shift + Tab`), single-click tray snippet quick-insert list, built-in snippets editor, Punto Switcher `replace.dat` importer, and automatic hook recovery after sleep/hibernation.
+
+- **[Download (.zip)](https://github.com/88888x88888x88888-ops/keyflip/releases/latest)**
+- **[Repository & screenshots](https://github.com/88888x88888x88888-ops/keyflip)**
+
+---
 
 ### MailWing
 `Windows` · `Android` · `Email / IMAP` · `Local AI` · `RU / EN`
