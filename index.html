@@ -929,39 +929,6 @@
         releasedAt: "2026-12-12"
       },
       {
-        id: "icon-forge",
-        name: "Icon Forge",
-        nameEn: "Icon Forge",
-        platform: "Android",
-        platforms: ["Android"],
-        version: "v0.4.9",
-        tagsRu: ["Android", "Иконки", "Threads", "Виджеты 1×1", "RU / EN"],
-        tagsEn: ["Android", "Icons", "Threads", "1×1 Widgets", "RU / EN"],
-        description: "Android-студия иконок: скачайте иконки или скриншот из Threads/мессенджеров и импортируйте в приложение (галерея или двухпроходная автонарезка со скрина), чистые виджеты 1×1 без значка в углу, маски (Squircle/Круг/Квадрат), авто-кроп, наборы .icpack с опциональными обоями, панорамирование/зум обоев и дизайн Accordee.",
-        descriptionEn: "Android icon studio: save icons or screenshots from Threads/messengers and import them into the app (gallery or two-pass screenshot slicer), badge-free 1×1 home-screen widgets, masks (Squircle/Circle/Square), auto-crop, shareable .icpack bundles with opt-in wallpaper, pinch/pan wallpaper preview, and Accordee theme.",
-        downloadLabelRu: "Скачать (.apk / .zip)",
-        downloadLabelEn: "Download (.apk / .zip)",
-        screenshotRu: "https://raw.githubusercontent.com/88888x88888x88888-ops/icon-forge/main/assets/screenshots/screen_01_icons_ru.jpg",
-        screenshotEn: "https://raw.githubusercontent.com/88888x88888x88888-ops/icon-forge/main/assets/screenshots/screen_01_icons_ru.jpg",
-        screenshots: [
-          {
-            platform: "Android",
-            kind: "mobile",
-            ru: "https://raw.githubusercontent.com/88888x88888x88888-ops/icon-forge/main/assets/screenshots/screen_01_icons_ru.jpg",
-            en: "https://raw.githubusercontent.com/88888x88888x88888-ops/icon-forge/main/assets/screenshots/screen_01_icons_ru.jpg"
-          },
-          {
-            platform: "Android",
-            kind: "mobile",
-            ru: "https://raw.githubusercontent.com/88888x88888x88888-ops/icon-forge/main/assets/screenshots/screen_03_wallpaper_ru.jpg",
-            en: "https://raw.githubusercontent.com/88888x88888x88888-ops/icon-forge/main/assets/screenshots/screen_03_wallpaper_ru.jpg"
-          }
-        ],
-        repoUrl: "https://github.com/88888x88888x88888-ops/icon-forge",
-        releaseUrl: "https://github.com/88888x88888x88888-ops/icon-forge/releases/latest",
-        releasedAt: "2026-12-20"
-      },
-      {
         id: "forgedesk",
         name: "ForgeDesk",
         nameEn: "ForgeDesk",
@@ -1027,7 +994,15 @@
       }
     };
 
-    let catalog = [...FALLBACK_CATALOG];
+    function sortNewestFirst(items) {
+      return [...items].sort((a, b) => {
+        const da = (a && a.releasedAt) ? String(a.releasedAt) : "";
+        const db = (b && b.releasedAt) ? String(b.releasedAt) : "";
+        return db.localeCompare(da);
+      });
+    }
+
+    let catalog = sortNewestFirst(FALLBACK_CATALOG);
     let currentFilter = "all";
     const cardPreviewModes = Object.create(null);
     let currentLang = localStorage.getItem("dimsotis_lang") ||
@@ -1296,7 +1271,7 @@
         if (res.ok) {
           const data = await res.json();
           if (Array.isArray(data) && data.length > 0) {
-            catalog = data;
+            catalog = sortNewestFirst(data.filter((item) => item && item.id !== "icon-forge"));
             renderFilters();
             renderGrid();
           }

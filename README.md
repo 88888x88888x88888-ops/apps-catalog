@@ -25,6 +25,16 @@
 
 ---
 
+### ForgeDesk
+`Android` · `Лаунчер` · `Виджеты` · `Иконки` · `RU / EN`
+
+Нативный Android-лаунчер на базе открытого кода Lawnchair (Apache 2.0) с локальными папками-пакетами иконок (`Pictures/IconPacks/`, 8 оптимизированных WebP-наборов в комплекте), автоподстановкой иконок по имени приложения, управлением паками по мини-папкам, адаптивным доком и подсказками для Android 13–15.
+
+- **[Скачать (.apk / .zip)](https://github.com/88888x88888x88888-ops/ForgeDesk/releases/latest)**
+- **[Репозиторий и скриншоты](https://github.com/88888x88888x88888-ops/ForgeDesk)**
+
+---
+
 ### MailWing
 `Windows` · `Android` · `Почта / IMAP` · `Локальный ИИ` · `RU / EN`
 
@@ -95,26 +105,6 @@
 
 ---
 
-### Icon Forge
-`Android` · `Иконки` · `Threads` · `Виджеты 1×1` · `RU / EN`
-
-Android-студия иконок: скачайте иконки или скриншот из Threads/мессенджеров и импортируйте в приложение (галерея или двухпроходная автонарезка со скрина), чистые виджеты 1×1 без значка в углу, маски (Squircle/Круг/Квадрат), авто-кроп, наборы `.icpack` с опциональными обоями, панорамирование/зум обоев и дизайн Accordee.
-
-- **[Скачать (.apk / .zip)](https://github.com/88888x88888x88888-ops/icon-forge/releases/latest)**
-- **[Репозиторий и скриншоты](https://github.com/88888x88888x88888-ops/icon-forge)**
-
----
-
-### ForgeDesk
-`Android` · `Лаунчер` · `Виджеты` · `Иконки` · `RU / EN`
-
-Нативный Android-лаунчер на базе открытого кода Lawnchair (Apache 2.0) с локальными папками-пакетами иконок (`Pictures/IconPacks/`, 8 оптимизированных WebP-наборов в комплекте), автоподстановкой иконок по имени приложения, управлением паками по мини-папкам, адаптивным доком и подсказками для Android 13–15.
-
-- **[Скачать (.apk / .zip)](https://github.com/88888x88888x88888-ops/ForgeDesk/releases/latest)**
-- **[Репозиторий и скриншоты](https://github.com/88888x88888x88888-ops/ForgeDesk)**
-
----
-
 ## Обратная связь и каталог
 
 Все утилиты в этом каталоге полностью бесплатны и с открытым исходным кодом (без скрытых ограничений):
@@ -140,6 +130,16 @@ Each project has its own public repository with full source code, documentation,
 
 - **[Download (.zip)](https://github.com/88888x88888x88888-ops/keyflip/releases/latest)**
 - **[Repository & screenshots](https://github.com/88888x88888x88888-ops/keyflip)**
+
+---
+
+### ForgeDesk
+`Android` · `Launcher` · `Widgets` · `Icons` · `RU / EN`
+
+Android launcher built on open-source Lawnchair (Apache 2.0) with local folder-based icon packs (`Pictures/IconPacks/`, 8 optimized WebP packs bundled), name-based auto-matching, mini-folder pack management, adaptive dock, and one-tap Android 13–15 system tips.
+
+- **[Download (.apk / .zip)](https://github.com/88888x88888x88888-ops/ForgeDesk/releases/latest)**
+- **[Repository & screenshots](https://github.com/88888x88888x88888-ops/ForgeDesk)**
 
 ---
 
@@ -210,26 +210,6 @@ Multi-monitor Frosted Glass dashboard for GitHub Releases & traffic stats, Threa
 
 - **[Download (.zip)](https://github.com/88888x88888x88888-ops/pulse-hud/releases/latest)**
 - **[Repository & screenshots](https://github.com/88888x88888x88888-ops/pulse-hud)**
-
----
-
-### Icon Forge
-`Android` · `Icons` · `Threads` · `1×1 Widgets` · `RU / EN`
-
-Android icon studio: save icons or screenshots from Threads/messengers and import them into the app (gallery or two-pass screenshot slicer), badge-free 1×1 home-screen widgets, masks (Squircle/Circle/Square), auto-crop, shareable `.icpack` bundles with opt-in wallpaper, pinch/pan wallpaper preview, and Accordee theme.
-
-- **[Download (.apk / .zip)](https://github.com/88888x88888x88888-ops/icon-forge/releases/latest)**
-- **[Repository & screenshots](https://github.com/88888x88888x88888-ops/icon-forge)**
-
----
-
-### ForgeDesk
-`Android` · `Launcher` · `Widgets` · `Icons` · `RU / EN`
-
-Android launcher built on open-source Lawnchair (Apache 2.0) with local folder-based icon packs (`Pictures/IconPacks/`, 8 optimized WebP packs bundled), name-based auto-matching, mini-folder pack management, adaptive dock, and one-tap Android 13–15 system tips.
-
-- **[Download (.apk / .zip)](https://github.com/88888x88888x88888-ops/ForgeDesk/releases/latest)**
-- **[Repository & screenshots](https://github.com/88888x88888x88888-ops/ForgeDesk)**
 
 ---
 
